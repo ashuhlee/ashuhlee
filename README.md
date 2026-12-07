@@ -10,7 +10,11 @@ or making tech content. I also love terminal tools :) check out my projects and 
 
 <!-- <img align='right' src='https://github.com/user-attachments/assets/4a3c69a9-58d1-4a84-836c-1cfc2219fd8c' width='190' height='190' style="opacity: 0;"> -->
 
- #### what I'm building 💭☆
+ #### *some things I do* 🎧
+ ・ iOS, mobile, fullstack and frontend development<br>
+ ・ lots of design, and running a little business on the side<br>
+
+ #### *what I'm building* 💭☆
  ・ **lysta:** save, organize and share your wishlisted items with friends<br>
  ・ **loggi:** track and log your daily meals, steps and weight (beta out soon!)<br>
 
