@@ -3,7 +3,7 @@
 
 I'm **Ashley**, a software engineer, student, creative programmer, and hobbyist designer
 
-Currently a frontend engineer intern [@Sunlife](https://www.sunlife.ca/) & incoming software engineer intern [@Manulife](https://www.manulife.com/)
+Incoming software engineer intern [@Manulife](https://www.manulife.com/) & currently a frontend engineer intern [@Sunlife](https://www.sunlife.ca/)
 
 I love building fun and intuitive things. when i'm not *coding*, you can find me pushing pixels<br>
 or making tech content. I also love terminal tools :) check out my projects and [portfolio](https://www.ashuhlee.ca)!
