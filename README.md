@@ -15,8 +15,8 @@ or making tech content. I also love terminal tools ~ check out my projects and [
  ・ lots of design, and running a little business on the side<br>
 
  #### *what I'm building* 💭☆
- ・ **lysta:** save, organize and share your wishlisted items with friends<br>
  ・ **loggi:** track and log your daily meals, steps and weight - beta out soon :)<br>
+ ・ **lysta:** save, organize and share your wishlisted items with friends<br>
 
 <!-- <a href="https://ghostty.org/" target="_blank"><img src="https://img.shields.io/badge/~%20Terminal-ghostty-7983DA?style=flat&labelColor=282836" alt="Terminal"></a>
 <a href="https://www.jetbrains.com/" target="_blank"><img src="https://img.shields.io/badge/Editor-jetbrains-F883CF?style=flat&labelColor=282836" alt="Editor"></a>
